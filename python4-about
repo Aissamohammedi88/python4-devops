@@ -1,0 +1,5 @@
+# 1. S'assurer que le chemin d'installation est actif
+export PATH="$HOME/.local/bin:$PATH"
+
+# 2. Vérifier que python4 répond
+python4 about
